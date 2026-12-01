@@ -7,6 +7,7 @@ All notable work on SiteMatch is recorded here.
 ### Changed
 - The GitHub organization was renamed from DVRK-ORG to **Vullki**. `LICENSE` now reads `Vullki`, and the links below point to `github.com/Vullki/sitematch` (old `DVRK-ORG` links still redirect).
 - `README.md` opens with a hero banner and shows the scoring model and the verification steps as images (`docs/images/`).
+- A `.gitignore` keeps local release ZIPs and tool folders out of the repo.
 - This changelog now carries the full 1.0.0 history instead of the short summary.
 
 ## 1.0.0 — 2026-11-08
