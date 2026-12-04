@@ -14,6 +14,8 @@ The host agent needs live web search and the ability to open pages. Without thos
 
 ## Install
 
+**[Download the latest release](https://github.com/Vullki/sitematch/releases/latest)** and get the `sitematch` ZIP. Upload it to claude.ai as it is, or unzip it for Claude Code and Codex.
+
 Copy the whole `sitematch` folder, not just `SKILL.md`. The folder name must stay `sitematch`.
 
 ### Claude Code
@@ -34,7 +36,7 @@ See [Use Skills in Claude Code](https://code.claude.com/docs/en/skills).
 1. Enable **Code execution and file creation** in Settings → Capabilities (called **Create and edit files** in some layouts).
 2. Go to **Customize → Skills**.
 3. Click **+**, then **Create skill**, then **Upload a skill**.
-4. Upload a ZIP whose root is the `sitematch` folder (so the archive contains `sitematch/SKILL.md`, not loose files).
+4. Upload the ZIP from the [latest release](https://github.com/Vullki/sitematch/releases/latest). If you build your own, its root must be the `sitematch` folder (so the archive contains `sitematch/SKILL.md`, not loose files).
 
 ```
 sitematch.zip

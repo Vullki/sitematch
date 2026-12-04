@@ -2,9 +2,15 @@
 
 All notable work on SiteMatch is recorded here.
 
-## Unreleased — 2026-11-26
+## 1.0.0 release — 2026-12-05
 
-### Changed
+First tagged release, with a ready-to-upload ZIP. The skill text is the same as on 2026-11-08; only the packaging and documents changed.
+
+### Added
+- GitHub release `v1.0.0` with `sitematch-v1.0.0.zip`: its root is the `sitematch` folder, so it uploads to claude.ai as it is.
+- `README.md` links to the latest release in the install steps.
+
+### Changed (2026-11-26 to 2026-12-01)
 - The GitHub organization was renamed from DVRK-ORG to **Vullki**. `LICENSE` now reads `Vullki`, and the links below point to `github.com/Vullki/sitematch` (old `DVRK-ORG` links still redirect).
 - `README.md` opens with a hero banner and shows the scoring model and the verification steps as images (`docs/images/`).
 - A `.gitignore` keeps local release ZIPs and tool folders out of the repo.
