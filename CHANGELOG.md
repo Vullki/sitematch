@@ -6,6 +6,8 @@ All notable work on SiteMatch is recorded here.
 
 ### Changed
 - New original icon (`assets/icon.png`): two linked sites in brushed steel. It replaces `assets/icon.svg`, whose origin was never confirmed. The skill text is unchanged.
+- The Product Hunt thumbnail and logo use the same icon, and so does the SiteMatch card on [vullki.com](https://vullki.com/).
+- The GitHub repository has topics and a link to vullki.com.
 
 ## 1.0.0 release — 2026-12-05
 
