@@ -2,6 +2,11 @@
 
 All notable work on SiteMatch is recorded here.
 
+## 1.0.1 — 2026-12-05
+
+### Changed
+- New original icon (`assets/icon.png`): two linked sites in brushed steel. It replaces `assets/icon.svg`, whose origin was never confirmed. The skill text is unchanged.
+
 ## 1.0.0 release — 2026-12-05
 
 First tagged release, with a ready-to-upload ZIP. The skill text is the same as on 2026-11-08; only the packaging and documents changed.
@@ -60,4 +65,4 @@ The original skill was a private draft (~157 lines). It already ranked websites 
 ### Still open
 
 - The six eval prompts are documented but have not yet been run live against real sites.
-- The icon’s origin and license were not independently verified before publish. Confirm it is original or permissively licensed if that still needs checking.
+- The icon’s origin and license were not independently verified before publish. Resolved in 1.0.1, which replaces it with an original icon.

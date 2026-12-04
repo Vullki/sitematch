@@ -96,7 +96,7 @@ sitematch/
 ├── CHANGELOG.md
 ├── evals/prompts.md
 ├── agents/openai.yaml
-├── assets/icon.svg
+├── assets/icon.png
 └── docs/images/        # README images
 ```
 
